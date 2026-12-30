@@ -1,0 +1,2 @@
+evaluation_samples,training_samples,number_of_identities,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1
+549,2781,8,1.0,1.0,1.0,1.0,1.0

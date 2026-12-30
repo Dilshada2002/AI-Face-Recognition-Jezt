@@ -1,0 +1,2 @@
+training_images,evaluation_images,training_pairs,evaluation_pairs,selected_threshold,training_eer,true_positive,false_negative,true_negative,false_positive,evaluation_far,evaluation_frr,evaluation_pair_accuracy
+2781,549,3865590,150426,0.24377469718456268,0.0014171764199708914,22856,22,127537,11,8.624204221155957e-05,0.000961622519451001,0.9997806230305931

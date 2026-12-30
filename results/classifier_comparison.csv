@@ -1,0 +1,3 @@
+model,training_images,evaluation_images,accuracy,balanced_accuracy,accuracy_difference_vs_baseline
+ArcFace Prototype Classifier,2781,549,1.0,1.0,0.0
+Linear SVM on Frozen ArcFace Embeddings,2781,549,1.0,1.0,0.0

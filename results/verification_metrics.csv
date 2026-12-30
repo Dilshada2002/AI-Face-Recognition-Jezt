@@ -1,0 +1,2 @@
+evaluation_images,evaluation_identities,total_pairs,genuine_pairs,impostor_pairs,roc_auc,equal_error_rate,eer_threshold,average_precision
+549,8,150426,22878,127548,0.9999307080156044,0.0005272632802443677,0.23380595445632935,0.9997691364299534
